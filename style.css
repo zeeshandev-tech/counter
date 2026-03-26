@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "inter","san-serif";
+    height: 100vh;
+    background-image: radial-gradient(ellipse, #385300,#212900);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    background-color: #bef227;
+    width: 476px;
+    height: 615px;
+    border-radius: 12px;
+    box-shadow: 0 25px 121px rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+    
+}
+
+.counter_value{
+
+color: #1d2507;
+font-size: 200px;
+font-weight: 600;
+margin-top: 10px;
+
+
+}
+button{
+    all: unset;
+}
+.fancy-counter{
+    opacity: 0.6;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    width: 200px;
+    text-align: center;
+    line-height: 0.9;
+    font-weight: 500px;
+    font-size: 32px;
+    margin-top: 60px;
+
+}
+.counter_reset-button{
+    cursor: pointer;
+     
+
+}
+
+.counter_reset-icon{
+     opacity: 0.3;
+    font-size: 30px;
+    transition: all 0.4s;
+    
+
+}
+.counter_reset-icon:hover{
+    opacity: 0.7;
+   
+}
+
+.counter_buttons{
+    background-color: black;
+    height: 116px;
+    width: 100%;
+    margin-top: auto;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    display: flex;
+   
+
+
+}
+.counter_icon--plus{
+    cursor: pointer;
+
+}
+.counter_icon--minus{
+    cursor: pointer;
+
+}
+.counter_button{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.4s;
+
+}
+
+.counter_icon{
+    color: #bef227;
+    opacity: 0.9
+    ;
+    font-size: 40px;
+    
+
+   
+
+
+}
+.counter_button:hover{
+    background-color: #212b06;
+}
+
+/* @media (max-width:680px){
+    .container{
+        width: 1005;
+        height: 100%;
+        border-radius: 0;
+    }
+    .counter_tittle
+} */
+ .counter_button--increase{
+     border-left: 1px solid rgba(189, 254, 0, 0.15);
+ }
+
+
+.counter--limit { 
+    background-color: red !important; /* Test with a loud color first! */
+    opacity: 0.5;
+}
+
+.counter--limit .counter_button--increase {
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+
+body.counter--limit {
+    background-color: #bdc3c7; 
+    transition: all 0.4s ease;
+}
+
+body.counter--limit .counter_value {
+    color: #7f8c8d; 
+}
+.instructions{
+    color: aliceblue;
+    position: absolute;
+    bottom: 500px;
+    left: 70px;
+    font-size: larger;
+
+}
+li{
+    color: aliceblue;
+}
